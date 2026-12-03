@@ -356,6 +356,12 @@ Choose the right framework for your use case with this production-focused compar
     frameworks.
 - [Firecrawl](https://github.com/firecrawl/firecrawl)
   - Effortlessly turn websites into clean, LLM-ready markdown.
+- [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor)
+  <!-- verified: 2026-12-03 -->
+  - Apache-2.0 single-pass INT8 ONNX joint NER and relation extractor (Python and
+    standalone Java 17+) that extracts typed entities, triples, and W3C
+    Schema.org JSON-LD graphs via verbatim character-offset span slicing for
+    deterministic GraphRAG and structured document ingestion on CPU.
 - [LlamaParse](https://github.com/run-llama/llama_cloud_services)
   - Specialized parsing for complex PDFs with table extraction capabilities.
 - [Marker](https://github.com/datalab-to/marker)
