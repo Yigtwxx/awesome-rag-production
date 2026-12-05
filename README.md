@@ -343,6 +343,11 @@ Choose the right framework for your use case with this production-focused compar
 
 ## Data Ingestion & Parsing
 
+- [Apex Flow Web Scraper](https://github.com/Apexflowlabsllc/apex-flow-web-scraper)
+  <!-- verified: 2026-12-05 -->
+  - Firecrawl-compatible scraping API and MCP server that turns web pages into
+    clean Markdown for ingestion, with site crawling and mapping, search with
+    page content, and change tracking to flag pages that need re-indexing.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai)
   - An open-source web crawler purpose-built for LLM pipelines. Converts web
     pages into clean, structured markdown or JSON ready for ingestion — with
