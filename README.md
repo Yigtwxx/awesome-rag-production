@@ -389,7 +389,7 @@ Choose the right framework for your use case with this production-focused compar
     screenshot-heavy manuals into semantic Markdown, structured chunks, source
     maps, and split documents for RAG ingestion.
 - [StructMint B2B Automation Kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit)
-  <!-- verified: 2026-12-09 -->
+  <!-- verified: 2026-12-08 -->
   - Open-source MIT MCP server, n8n community node, and pay-per-event Apify
     Actors for deterministic PDF table extraction, scanned PDF and receipt
     OCR, and podcast audio-to-RAG chunking with structured Markdown and JSON
