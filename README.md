@@ -388,6 +388,11 @@ Choose the right framework for your use case with this production-focused compar
     with optional local VLM/LLM review to turn forms, flowcharts, tables, and
     screenshot-heavy manuals into semantic Markdown, structured chunks, source
     maps, and split documents for RAG ingestion.
+- [Tablewise](https://tablewise.dev/)
+  <!-- verified: 2026-12-08 -->
+  - Managed document-to-Markdown API focused on table fidelity: PDF (digital and scanned), Excel and
+    Office files become Markdown with whole table rows and a provenance header, with MIT-licensed
+    LangChain and LlamaIndex connectors.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured)
   - Open-source pipelines for preprocessing complex, unstructured data.
 
