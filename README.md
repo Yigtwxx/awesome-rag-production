@@ -388,6 +388,12 @@ Choose the right framework for your use case with this production-focused compar
     with optional local VLM/LLM review to turn forms, flowcharts, tables, and
     screenshot-heavy manuals into semantic Markdown, structured chunks, source
     maps, and split documents for RAG ingestion.
+- [StructMint B2B Automation Kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit)
+  <!-- verified: 2026-12-09 -->
+  - Open-source MIT MCP server, n8n community node, and pay-per-event Apify
+    Actors for deterministic PDF table extraction, scanned PDF and receipt
+    OCR, and podcast audio-to-RAG chunking with structured Markdown and JSON
+    outputs.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured)
   - Open-source pipelines for preprocessing complex, unstructured data.
 
