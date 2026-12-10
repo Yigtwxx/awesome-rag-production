@@ -23,6 +23,11 @@ A curated collection of high-quality blogs and resources for staying up-to-date 
   - Excellent technical guides on vector databases, semantic search, and RAG
     architectures. _(Focus: RAG, Vector Search)_
 
+- [PastAGI](https://pastagi.com/) - PastAGI.
+  - Practical AI engineering guides with audited serving and eval math -
+    inference pricing audits, reasoning-transparency analysis, and agent
+    data-leak defenses. _(Focus: LLM Engineering, Evals, Production)_
+
 ## Deep Learning (DL) & Research
 
 - [Berkeley AI Research (BAIR)](https://bair.berkeley.edu/blog/) - UC Berkeley.
