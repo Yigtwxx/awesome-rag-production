@@ -1146,6 +1146,12 @@ This approach scales better than human evaluation and provides consistent, autom
     the complexity of adaptive batching and multi-model serving, allowing you to
     deploy any model to any cloud (AWS Lambda, EC2, Kubernetes) with one
     command.
+- [Floo](https://getfloo.com)
+  <!-- verified: 2026-12-10 -->
+  - A hosting platform for production web apps, with managed Postgres, auth,
+    scheduled jobs, and storage managed through an API and MCP server. It fits
+    RAG services that need the app and its Postgres-backed retrieval data
+    deployed and operated together without running Kubernetes.
 - [KServe](https://github.com/kserve/kserve)
   <!-- verified: 2026-08-01 -->
   - Kubernetes-native model serving with a standard inference protocol. Provides
