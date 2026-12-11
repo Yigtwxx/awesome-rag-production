@@ -382,6 +382,9 @@ Choose the right framework for your use case with this production-focused compar
   - Managed document intelligence platform for parsing, extracting, and
     classifying complex PDFs, spreadsheets, and office files into structured
     outputs for RAG ingestion.
+- [SameDayDesk Read](https://agents.samedaydesk.com/md/)
+  <!-- verified: 2026-12-11 -->
+  - Keyless HTTPS prefix that returns one public page as Markdown for RAG ingestion.
 - [Semark](https://github.com/KingsleyOWO/Semark)
   <!-- verified: 2026-07-24 -->
   - An Apache-2.0 document-processing pipeline that combines MinerU evidence
