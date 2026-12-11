@@ -640,6 +640,12 @@ zero-shot retrieval performance.
   - A lightweight, serverless-friendly reranking library. It runs quantized
     cross-encoder models directly on the CPU (no Torch/GPU required), making it
     ideal for edge deployments or cost-sensitive architectures.
+- [Inola Decider](https://inola.ai/docs/models/decider/)
+  <!-- verified: 2026-12-11 -->
+  - Decision model that returns answer probabilities in a single forward pass,
+    without text generation, and detects when the answer is absent from the input
+    text. Checks whether retrieved context holds the answer before generation.
+    Free plan.
 - [PageIndex](https://github.com/VectifyAI/PageIndex)
   <!-- verified: 2026-08-01 -->
   - Builds a hierarchical table-of-contents index over long documents and
