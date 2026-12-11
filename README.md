@@ -1301,6 +1301,7 @@ and often layers caching on top — without requiring per-provider changes to ap
 | [LiteLLM](https://github.com/BerriAI/litellm) | Self-host / Cloud | 100+ providers | Redis / S3 / Disk | Built-in | Multi-provider routing, OpenAI-compatible proxy |
 | [Portkey](https://github.com/Portkey-AI/gateway) | Self-host / Cloud | 200+ providers | Built-in | Dashboard | Enterprise gateway with observability |
 | [Bifrost](https://github.com/maximhq/bifrost) | Self-host | 23+ providers | Semantic | Built-in | Self-hosted routing, failover, and governance |
+| [Manifest](https://github.com/mnfst/llm-gateway) | Self-host / Cloud | API-key, local, and custom providers | — | Per-request, with spend limits | Self-hosted AI governance, routing, and fallbacks |
 | [Helicone](https://github.com/Helicone/helicone) | Self-host / Cloud | OpenAI + Anthropic | Built-in | Fine-grained token analytics | Cost optimization and prompt versioning |
 | [OpenRouter](https://openrouter.ai/) | Managed | 100+ models | — | Per-request | Unified model marketplace, no infra |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Managed (edge) | Major providers | Built-in | Real-time analytics | Edge-deployed, global routing |
@@ -1318,6 +1319,12 @@ and often layers caching on top — without requiring per-provider changes to ap
   <!-- verified: 2026-09-02 -->
   - An Apache-2.0, self-hosted AI gateway for multi-provider routing, failover,
     load balancing, observability, guardrails, and budget controls.
+- [Manifest](https://github.com/mnfst/llm-gateway)
+  <!-- verified: 2026-12-11 -->
+  - An MIT-licensed LLM gateway for self-hosted AI governance that puts one
+    OpenAI-compatible endpoint in front of provider API keys, local models, and
+    custom providers, with routing, fallbacks, per-request cost tracking, spend
+    limits, and optional request recording.
 - [Helicone](https://github.com/Helicone/helicone)
   - A developer-first observability and gateway platform. One-line integration
     (change base URL) adds token-level cost tracking, latency dashboards, prompt
