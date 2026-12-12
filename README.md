@@ -377,6 +377,12 @@ Choose the right framework for your use case with this production-focused compar
     data across 100+ languages. Its PP-StructureV3 pipeline recovers tables,
     formulas, and reading order, providing a self-hostable parsing layer for
     document-heavy RAG ingestion.
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)
+  <!-- verified: 2026-12-12 -->
+  - Apache-2.0 document parser that reads PDFs, scans and Office files with a
+    vision model on your own model account and returns blocks, tables and
+    schema fields with a page box per value, so RAG answers can cite their
+    source; it also serves Reducto's HTTP API for self-hosted migration.
 - [Reducto](https://reducto.ai/)
   <!-- verified: 2026-07-30 -->
   - Managed document intelligence platform for parsing, extracting, and
