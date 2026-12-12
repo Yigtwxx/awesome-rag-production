@@ -1048,6 +1048,12 @@ Groundedness, and Answer Relevance.
   - A framework that uses an "LLM-as-a-Judge" to evaluate your pipeline. It
     calculates metrics like Faithfulness (did the answer come from the context?)
     and Answer Relevance without needing human-labeled ground truth.
+- [RAGAudit OSS](https://github.com/233333hi/ragaudit-oss)
+  <!-- verified: 2026-12-12 -->
+  - Deterministic, zero-dependency Python stdlib auditor for CI pipelines that
+    checks chunk-level grounding, citation attribution, and retrieval
+    precision/recall offline without incurring LLM-as-a-judge API latency or
+    variance.
 - [TruLens](https://github.com/truera/trulens)
   - The library that introduced the RAG Triad (context relevance, groundedness,
     answer relevance) as a systematic evaluation framework. It wraps LangChain,
