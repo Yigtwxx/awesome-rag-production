@@ -1400,6 +1400,13 @@ before — not after — cost becomes a budget crisis.
     per-feature aggregates — with Stripe integration for usage-based billing.
     Critical for SaaS RAG products that need chargeback or quota enforcement
     at the customer level.
+- [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
+  <!-- verified: 2026-12-13 -->
+  - An MIT-licensed dataset of free LLM, embedding and rerank API tiers, with
+    each provider entry dated and linked to the provider's own docs, plus a JSON
+    API and an MCP server. Useful before production: run the prototype at zero
+    inference cost, then check which free tiers are evaluation-only or forbid
+    commercial use before you depend on them.
 
 **Unit economics checklist:**
 
