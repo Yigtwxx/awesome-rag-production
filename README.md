@@ -806,6 +806,12 @@ their retrieval strategy based on intermediate results.
     retrieval, code interpreter, and function calling with minimal infrastructure
     overhead. Replaces the Assistants API, which sunsets on 2026-08-26 — the
     linked migration guide maps Threads to Conversations and Runs to Responses.
+- [pdfctx](https://github.com/StanislavV01/pdfctx)
+  <!-- verified: 2026-12-13 -->
+  - An MCP server and Python library that gives agents local, citable search over PDF, Word,
+    PowerPoint and HTML: table rows returned with their headers, routing to the right document in
+    a large folder, and whole statement pages for line-item questions, with no model needed at
+    indexing time.
 - [RAGFlow](https://github.com/infiniflow/ragflow) — see [Frameworks & Orchestration](#frameworks--orchestration) for the full entry.
   - Extends the core RAGFlow engine with agentic capabilities: dynamic document re-ranking, query decomposition, and adaptive retrieval strategies based on query complexity.
 
