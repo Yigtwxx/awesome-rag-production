@@ -688,6 +688,10 @@ are the main themes?") that standard vector search struggles to address.
   - An end-to-end application that extracts knowledge graphs from unstructured
     documents into Neo4j using LLMs. Provides a UI for exploring the resulting
     graph and integrates with LangChain's Neo4j vector + graph retrieval.
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph)
+  <!-- verified: 2026-12-13 -->
+  - A local, ontology-governed GraphRAG framework with source-checked citations,
+    explicit abstention, MCP integration, and auditable governance.
 
 **Context Compression:**
 
