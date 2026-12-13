@@ -1043,6 +1043,12 @@ Groundedness, and Answer Relevance.
     prompt or model change is gated by assertions instead of eyeballed in a
     notebook. It also ships adversarial red-teaming and vulnerability scanning,
     covering the security half of RAG evaluation that quality metrics alone miss.
+- [RAG Eval MCP Server](https://github.com/rxlee123/rag-eval-mcp-server)
+  <!-- verified: 2026-12-13 -->
+  - An offline MCP server that returns Precision@K, Recall@K, MRR, and nDCG@K
+    for a retrieval run, audits chunk quality, scores groundedness, and diffs
+    two runs, so an agent can gate a retrieval change from inside its own
+    harness instead of re-implementing the metrics per project.
 - [Ragas](https://github.com/vibrantlabsai/ragas)
   <!-- verified: 2026-11-07 -->
   - A framework that uses an "LLM-as-a-Judge" to evaluate your pipeline. It
