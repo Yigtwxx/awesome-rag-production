@@ -1269,6 +1269,9 @@ different bottleneck — deploying them in combination yields compounding return
 
 ## Security & Compliance
 
+- [GCC & Egypt Sovereign AI Compliance & Private RAG Audit](https://github.com/madonamero8-ship-it/learnai-gcc-ai-compliance-audit)
+  <!-- verified: 2026-12-13 -->
+  - An open-source (MIT) diagnostic engine and REST API that audits Private Local RAG architectures for regional data residency, pre-retrieval RBAC isolation, and PII controls across UAE PDPL, DIFC Regulation 10, ADGM DPR, Saudi SDAIA PDPL, Qatar QDPPL, and Egypt PDPL.
 - [Lakera Guard](https://www.lakera.ai/)
   - A low-latency security API that protects applications against prompt
     injections, data leakage, and toxic content in real-time. It acts as an
