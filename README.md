@@ -1115,6 +1115,12 @@ This approach scales better than human evaluation and provides consistent, autom
   - A tool specifically designed for troubleshooting retrieval issues. It
     visualizes your embedding clusters and retrieved document rankings, helping
     you understand *why* the model retrieved irrelevant context.
+- [ctxflow.sh](https://ctxflow.sh/)
+  <!-- verified: 2026-12-13 -->
+  - Context observability for RAG and agents. Records the document id,
+    version and hash of every retrieved chunk through OpenTelemetry SDKs
+    (Python, Node.js, PHP; Apache-2.0), so a wrong answer can be traced back
+    to a stale, changed or deleted source. Hosted platform; SDKs open source.
 - [Future AGI](https://github.com/future-agi/future-agi)
   <!-- verified: 2026-06-25 -->
   - Open-source platform for evaluating, tracing, and guardrailing RAG and agent
