@@ -680,7 +680,9 @@ are the main themes?") that standard vector search struggles to address.
     OpenSearch) and built-in Ragas and Langfuse hooks.
 - [GraphRAG Inspector](https://github.com/workdd/graphrag-inspector)
   <!-- verified: 2026-12-14 -->
-  - Browser-only debugger for Microsoft GraphRAG output that flags index problems such as unclustered entities or unreadable community reports, and traces each local or global search answer back to the records and prompt text it cited.
+  - Browser-only debugger for Microsoft GraphRAG output that flags index problems
+    such as unclustered entities or unreadable community reports, and traces each
+    local or global search answer back to the records and prompt text it cited.
 - [LlamaIndex PropertyGraphIndex](https://docs.llamaindex.ai/en/stable/module_guides/indexing/lpg_index_guide/)
   <!-- verified: 2026-08-01 -->
   - First-class knowledge graph indexing within the LlamaIndex ecosystem, and the
