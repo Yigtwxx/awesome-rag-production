@@ -5,6 +5,21 @@ adapted from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); as a
 curated list, this repository does not use semantic versions. Planned work is
 tracked in [ROADMAP.md](ROADMAP.md).
 
+## 2026-12
+
+### Added
+
+- New entries: Manifest (LLM Gateways & Routing) and CocoIndex (Frameworks &
+  Orchestration).
+
+### Changed
+
+- AutoGen and Marqo are marked as archived: both repositories were archived
+  upstream in November 2026. AutoGen now points to its successor, Microsoft
+  Agent Framework.
+- LlamaParse links to the current Python SDK. The old `llama_cloud_services`
+  repository is deprecated and archived.
+
 ## 2026-11
 
 ### Added
@@ -12,7 +27,8 @@ tracked in [ROADMAP.md](ROADMAP.md).
 - A landing site now sits at the site root, with Overview, Explore, Stacks,
   and Evidence pages generated from this list. The mkdocs list moved to
   `/docs/`, and old root URLs redirect to it.
-- New entries: XERJ and HelixDB (Vector Databases).
+- New entries: XERJ and HelixDB (Vector Databases), and ClickHouse Loom (Agent
+  Memory & Stateful Context).
 
 ### Removed
 
