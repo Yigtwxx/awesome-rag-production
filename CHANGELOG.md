@@ -20,6 +20,12 @@ tracked in [ROADMAP.md](ROADMAP.md).
 - LlamaParse links to the current Python SDK. The old `llama_cloud_services`
   repository is deprecated and archived.
 
+### Removed
+
+- The `pr-labeler` workflow. GitHub has blocked `pull_request_target` in public
+  repositories by default since 2 December 2026, so it no longer started, and no
+  other workflow read its `area/*` and `size/*` labels.
+
 ## 2026-11
 
 ### Added
