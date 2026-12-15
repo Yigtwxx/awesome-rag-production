@@ -301,6 +301,13 @@ Choose the right framework for your use case with this production-focused compar
   - Open-source production-ready RAG infrastructure with built-in agentic
     reasoning, hybrid search, and multimodal support. Designed for scalable
     deployments with automatic citations and enterprise-grade reliability.
+- [CocoIndex](https://github.com/cocoindex-io/cocoindex)
+  <!-- verified: 2026-12-14 -->
+  - An Apache-2.0 incremental indexing framework: pipelines are declared in
+    Python and run on a Rust engine that caches each step by input and code
+    hash, so a changed source document or transformation reprocesses only the
+    affected rows and removes stale ones from vector, relational, and graph
+    targets (pgvector, Qdrant, LanceDB, Neo4j, and others).
 - [DSPy](https://github.com/stanfordnlp/dspy)
   - Stanford's framework for programming — rather than prompting — language
     models. Compose RAG pipelines from typed modules and let DSPy's optimizers
