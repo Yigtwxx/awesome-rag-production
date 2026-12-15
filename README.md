@@ -416,14 +416,14 @@ selection criteria, MTEB caveats, dimensionality vs. cost, and when to fine-tune
 | [BAAI BGE-M3](https://huggingface.co/BAAI/bge-m3) | Multi-lingual, multi-granularity | 8,192 tokens | Self-host | Open-weight multilingual | [\[3P\]](benchmarks.md#2-embeddings--retrieval) |
 | [Nomic nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) | Long context, Apache 2.0 license | 8,192 tokens | Self-host / API | Open, long-context | — |
 | [Alibaba gte-multilingual-base](https://huggingface.co/Alibaba-NLP/gte-multilingual-base) | 70+ languages, compact | 8,192 tokens | Self-host | Multilingual, cost-sensitive | — |
-| [Jina jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3) | Task-adaptive LoRA adapters | 8,192 tokens | Self-host / API | Task-specific fine-tuning | — |
+| [Jina jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3) | Task-adaptive LoRA adapters, CC BY-NC 4.0 weights | 8,192 tokens | Self-host / API | Task-specific fine-tuning | — |
 
 **Selection guide:**
 
 - Use **MTEB Retrieval** scores (nDCG@10 on BEIR) as the primary benchmark — not overall MTEB average, which includes tasks irrelevant to RAG.
 - For **domain-specific corpora** (legal, medical, code), fine-tune a base model with `sentence-transformers` on your own labeled pairs; generic MTEB rankings will not predict your performance.
 - **Always use the same model** for indexing and querying — mismatched models are a silent recall killer (see [rag-pitfalls.md](rag-pitfalls.md#embedding-model-selection)).
-- For **multilingual** pipelines: BGE-M3, Cohere embed-v4, or jina-embeddings-v3 with task adapters.
+- For **multilingual** pipelines: BGE-M3, Cohere embed-v4, or jina-embeddings-v3 with task adapters. The Jina weights are CC BY-NC 4.0, so commercial self-hosting needs a separate license from Jina.
 
 **Trade-offs:**
 
@@ -922,7 +922,7 @@ pipeline and preserving layout information that text extraction destroys.
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Byaldi](https://github.com/AnswerDotAI/byaldi) | Quick ColPali deployment | Document pages (image) | Late interaction | Unmaintained since 2025-01 | — |
 | [ColPali](https://github.com/illuin-tech/colpali) | Layout-rich PDF retrieval | Document pages (image) | Late interaction | Research → Production | [\[3P\]](benchmarks.md#9-gaps--not-publicly-measured) |
-| [Jina CLIP v2](https://huggingface.co/jinaai/jina-clip-v2) | Multilingual vision search | Text + Image | Bi-encoder | Production | — |
+| [Jina CLIP v2](https://huggingface.co/jinaai/jina-clip-v2) | Multilingual vision search (CC BY-NC 4.0 weights) | Text + Image | Bi-encoder | Production | — |
 | [LlamaIndex Multi-Modal](https://docs.llamaindex.ai/en/stable/module_guides/models/multi_modal/) | End-to-end multimodal RAG | Text + Image | Framework module | Production | — |
 | [Marqo](https://github.com/marqo-ai/marqo) | Hybrid multimodal search | Text + Image | CLIP-based | Archived 2026-11 | — |
 | [Nomic Embed Vision](https://huggingface.co/nomic-ai/nomic-embed-vision-v1.5) | Drop-in cross-modal search | Text + Image | Bi-encoder | Production | — |
@@ -942,9 +942,12 @@ pipeline and preserving layout information that text extraction destroys.
     the fragile OCR → text-chunk → embed pipeline, preserving layout, tables, and
     diagrams that plain text extraction loses.
 - [Jina CLIP v2](https://huggingface.co/jinaai/jina-clip-v2)
+  <!-- verified: 2026-12-15 -->
   - A multilingual text-image embedding model supporting 89 languages with
     competitive retrieval benchmarks. Available as open weights and a managed API,
-    it is suited for global products that need cross-lingual visual search.
+    it is suited for global products that need cross-lingual visual search. The
+    weights are CC BY-NC 4.0; for commercial use, go through Jina's API or a
+    cloud marketplace listing.
 - [LlamaIndex Multi-Modal](https://docs.llamaindex.ai/en/stable/module_guides/models/multi_modal/)
   - First-class multimodal support within the LlamaIndex ecosystem: dedicated
     loaders, indexes, and query engines for mixing text and images in a single

@@ -19,6 +19,8 @@ tracked in [ROADMAP.md](ROADMAP.md).
   Agent Framework.
 - LlamaParse links to the current Python SDK. The old `llama_cloud_services`
   repository is deprecated and archived.
+- jina-embeddings-v3 and Jina CLIP v2 now state their license. The weights are
+  CC BY-NC 4.0, so they can't be self-hosted commercially without an agreement.
 
 ### Removed
 

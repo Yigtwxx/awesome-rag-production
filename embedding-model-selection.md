@@ -25,7 +25,7 @@ average.
 | **Dimensionality** | Drives vector-DB RAM and storage cost; Matryoshka models let you truncate dimensions with graceful quality loss. |
 | **Multilingual** | Non-English or mixed-language corpora need genuinely multilingual models. |
 | **Hosting** | API (no GPU ops, vendor lock-in, per-token cost) vs. self-host (GPU required, full data sovereignty). |
-| **License** | Apache-2.0 / MIT models can be self-hosted freely; check terms before committing. |
+| **License** | Apache-2.0 / MIT models can be self-hosted freely; check terms before committing. Open weights aren't always free for commercial use: jina-embeddings-v3 is CC BY-NC 4.0. |
 | **Cost** | Per-token API cost at indexing scale, or GPU cost at production throughput. |
 
 ---
@@ -40,7 +40,7 @@ average.
 | [BAAI BGE-M3](https://huggingface.co/BAAI/bge-m3) | Multilingual, multi-granularity | 8,192 | Self-host | Open-weight multilingual | [\[3P\]](benchmarks.md#2-embeddings--retrieval) |
 | [Nomic nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) | Long context, Apache 2.0 | 8,192 | Self-host / API | Open, long-context | — |
 | [Alibaba gte-multilingual-base](https://huggingface.co/Alibaba-NLP/gte-multilingual-base) | 70+ languages, compact | 8,192 | Self-host | Multilingual, cost-sensitive | — |
-| [Jina jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3) | Task-adaptive LoRA adapters | 8,192 | Self-host / API | Task-specific tuning | — |
+| [Jina jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3) | Task-adaptive LoRA adapters, CC BY-NC 4.0 weights | 8,192 | Self-host / API | Task-specific tuning | — |
 
 See [benchmarks.md §2](benchmarks.md#2-embeddings--retrieval) for the nDCG@10
 numbers and snapshot dates behind these rows.
