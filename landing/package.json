@@ -31,5 +31,8 @@
     "prettier": "3.10.1",
     "prettier-plugin-astro": "1.1.2",
     "typescript": "6.0.3"
+  },
+  "overrides": {
+    "css-what": "8.1.0"
   }
 }
