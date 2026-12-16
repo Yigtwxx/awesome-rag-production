@@ -9,8 +9,8 @@ tracked in [ROADMAP.md](ROADMAP.md).
 
 ### Added
 
-- New entries: Manifest (LLM Gateways & Routing) and CocoIndex (Frameworks &
-  Orchestration).
+- New entries: Manifest (LLM Gateways & Routing), CocoIndex (Frameworks &
+  Orchestration), and traceroot (Observability & Tracing).
 
 ### Changed
 
@@ -27,6 +27,12 @@ tracked in [ROADMAP.md](ROADMAP.md).
 - The `pr-labeler` workflow. GitHub has blocked `pull_request_target` in public
   repositories by default since 2 December 2026, so it no longer started, and no
   other workflow read its `area/*` and `size/*` labels.
+
+### Security
+
+- The landing site pins the transitive `css-what` dependency to 8.1.0, which
+  fixes three medium-severity advisories. It arrives through `astro` and `svgo`,
+  and the current `svgo` release still asks for `css-what` 7.
 
 ## 2026-11
 
