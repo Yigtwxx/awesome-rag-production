@@ -1328,6 +1328,7 @@ and often layers caching on top — without requiring per-provider changes to ap
 | [Manifest](https://github.com/mnfst/llm-gateway) | Self-host / Cloud | API-key, local, and custom providers | — | Per-request, with spend limits | Self-hosted AI governance, routing, and fallbacks |
 | [Helicone](https://github.com/Helicone/helicone) | Self-host / Cloud | OpenAI + Anthropic | Built-in | Fine-grained token analytics | Cost optimization and prompt versioning |
 | [OpenRouter](https://openrouter.ai/) | Managed | 100+ models | — | Per-request | Unified model marketplace, no infra |
+| [Straitly](https://straitly.ai/) | Managed | 100+ models | — | Per-request | One OpenAI-compatible key across model labs, provider failover |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Managed (edge) | Major providers | Built-in | Real-time analytics | Edge-deployed, global routing |
 
 - [LiteLLM](https://github.com/BerriAI/litellm)
@@ -1359,6 +1360,13 @@ and often layers caching on top — without requiring per-provider changes to ap
     models. Provides unified billing, automatic fallback, and model comparison
     without running any infrastructure — best for prototyping or multi-model
     evaluation.
+- [Straitly](https://straitly.ai/)
+  <!-- verified: 2026-12-16 -->
+  - A managed AI gateway with one OpenAI-compatible API key and base URL for
+    100+ models, including Claude, GPT, Gemini, Grok and DeepSeek. Moves a
+    request to another provider serving the same model when one goes down, and
+    bills per token from prepaid credits, with the cost returned on each
+    response and no charge for failed requests.
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/)
   - An edge-deployed LLM gateway integrated into the Cloudflare network. Adds
     caching, rate limiting, and real-time analytics with sub-millisecond routing
