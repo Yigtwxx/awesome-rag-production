@@ -1323,6 +1323,7 @@ and often layers caching on top — without requiring per-provider changes to ap
 | [Helicone](https://github.com/Helicone/helicone) | Self-host / Cloud | OpenAI + Anthropic | Built-in | Fine-grained token analytics | Cost optimization and prompt versioning |
 | [OpenRouter](https://openrouter.ai/) | Managed | 100+ models | — | Per-request | Unified model marketplace, no infra |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Managed (edge) | Major providers | Built-in | Real-time analytics | Edge-deployed, global routing |
+| [Weflayr](https://weflayr.com/?utm_source=awesome-rag-production&utm_medium=listing&utm_campaign=listings) | Managed | Major providers | Provider prompt caching | Per-request | Benchmarking models on your own calls, then routing on the results |
 
 - [LiteLLM](https://github.com/BerriAI/litellm)
   - An OpenAI-compatible proxy and SDK wrapper supporting 100+ LLM providers
@@ -1358,6 +1359,13 @@ and often layers caching on top — without requiring per-provider changes to ap
     caching, rate limiting, and real-time analytics with sub-millisecond routing
     overhead; suitable for globally distributed applications where gateway latency
     is a constraint.
+- [Weflayr](https://weflayr.com/?utm_source=awesome-rag-production&utm_medium=listing&utm_campaign=listings)
+  <!-- verified: 2026-12-16 -->
+  - A managed, OpenAI-compatible LLM gateway that benchmarks models on a sample
+    of your own production calls, then routes each call to the model that keeps
+    your quality at the lowest cost. Works with your own provider keys or with
+    Weflayr's; suited to RAG teams that need evidence before switching the
+    generation model.
 
 **When to Use an LLM Gateway:**
 
