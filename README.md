@@ -1157,6 +1157,7 @@ This approach scales better than human evaluation and provides consistent, autom
     against built-in and custom metrics, and surfaces production dashboards
     for cost, latency, and quality — all in a single self-hostable service.
 - [traceroot](https://github.com/traceroot-ai/traceroot)
+  <!-- verified: 2026-12-16 -->
   - Open-source platform that traces RAG and agent runs and lets LLM-judge
     detectors check a sample of production traces for problems such as
     hallucinated answers. Repeated failures are grouped into one signal that
