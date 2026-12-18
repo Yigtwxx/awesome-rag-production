@@ -809,6 +809,12 @@ their retrieval strategy based on intermediate results.
   - A lightweight framework for orchestrating role-playing autonomous AI agents.
     Define specialized "crew members" (Researcher, Writer, Critic) that work
     together on complex RAG tasks.
+- [EdgarProof](https://github.com/l0K1ngg/edgarproof)
+  <!-- verified: 2026-12-18 -->
+  - Auditable agentic RAG over SEC 10-K filings built with LangGraph and
+    LlamaIndex. Routes numeric questions to exact XBRL companyfacts data and
+    prose questions to hybrid RRF retrieval, verifies atomic claims against
+    character-span citations, and pauses unsupported claims for human review.
 - [LangGraph](https://github.com/langchain-ai/langgraph) — see [Frameworks & Orchestration](#frameworks--orchestration) for the full entry.
   - The canonical choice for cyclic, stateful agentic workflows with human-in-the-loop control and memory persistence.
 - [OpenAI Responses API](https://developers.openai.com/api/docs/assistants/migration)
