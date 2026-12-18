@@ -385,6 +385,11 @@ Choose the right framework for your use case with this production-focused compar
     data across 100+ languages. Its PP-StructureV3 pipeline recovers tables,
     formulas, and reading order, providing a self-hostable parsing layer for
     document-heavy RAG ingestion.
+- [Plainprobe YouTube Transcript](https://apify.com/plainprobe/youtube-transcript-ai)
+  <!-- verified: 2026-12-18 -->
+  - Managed Apify Actor that ingests YouTube videos, playlists, channels or
+    search results as transcripts, returning timestamped segments or RAG-ready
+    chunks that link back to the exact second of the video.
 - [Reducto](https://reducto.ai/)
   <!-- verified: 2026-07-30 -->
   - Managed document intelligence platform for parsing, extracting, and
