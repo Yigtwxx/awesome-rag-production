@@ -1129,6 +1129,13 @@ This approach scales better than human evaluation and provides consistent, autom
 
 ## Observability & Tracing
 
+- [Agnost AI](https://docs.agnost.ai/)
+  <!-- verified: 2026-12-19 -->
+  - Hosted monitoring and evals for RAG and agent apps in production. Reads
+    OpenTelemetry traces, judges every conversation with LLM judges against
+    plain-English failure patterns such as wrong or unsupported answers, turns
+    failures into eval datasets, and runs the evals as a CI check on pull
+    requests.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix)
   - A tool specifically designed for troubleshooting retrieval issues. It
     visualizes your embedding clusters and retrieved document rankings, helping
