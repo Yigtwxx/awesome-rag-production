@@ -398,6 +398,8 @@ Choose the right framework for your use case with this production-focused compar
     maps, and split documents for RAG ingestion.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured)
   - Open-source pipelines for preprocessing complex, unstructured data.
+- [xtra-ocr](https://xtraocr.com/?utm_source=github&utm_medium=list&utm_campaign=launch-2026-12)
+  - Hosted API that turns PDFs, scans and photos into Markdown for RAG ingestion, with the page and position of every line and a flat per-page price (1 USD per 1,000 pages, 200 free pages a month).
 
 ## Embedding Models
 
