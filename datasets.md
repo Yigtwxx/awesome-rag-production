@@ -24,6 +24,12 @@ Before choosing a model, check these live leaderboards:
 
 ## General Knowledge (Open Domain QA)
 
+- [CoFaithfulQA](https://huggingface.co/datasets/chengpingan/CoFaithfulQA)
+  <!-- verified: 2026-12-19 -->
+  - Six-subset QA benchmark from OpenBMB (NeurIPS 2025, MIT) covering natural
+    conflicts between retrieved context and parametric memory, scored via
+    context recall, memory recall, and memorization ratio for RAG faithfulness
+    evaluation.
 - [MS MARCO](https://microsoft.github.io/msmarco/) - 1M+ Queries.
   - Making AI the first truly conversational search engine.
   - _(Best For: Retrieval)_
