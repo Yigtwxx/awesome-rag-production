@@ -27,6 +27,9 @@ tracked in [ROADMAP.md](ROADMAP.md).
 - The `pr-labeler` workflow. GitHub has blocked `pull_request_target` in public
   repositories by default since 2 December 2026, so it no longer started, and no
   other workflow read its `area/*` and `size/*` labels.
+- Vestige (Agent Memory & Stateful Context). The project has moved from a
+  memory server to a guardrail and audit tool for coding agents, so the entry
+  no longer described it, and it shows no outside production use.
 
 ### Security
 
