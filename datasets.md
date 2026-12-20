@@ -99,6 +99,10 @@ types — spanning bio-medical IR, fact-checking, argument retrieval, and more.
   - Large-scale biomedical semantic indexing and question answering
     (registration required).
   - _(Best For: Semantic Indexing)_
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)
+  <!-- verified: 2026-12-20 -->
+  - Multilingual medical knowledge base and zero-auth Streamable HTTP MCP
+    corpus across Asian and English locales for non-diagnostic RAG grounding.
 - [MedQA (USMLE)](https://github.com/jind11/MedQA) - 12k+ MCQs.
   - Medical board exam questions across English, Chinese, and Taiwanese
     licensure.
