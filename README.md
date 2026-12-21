@@ -396,6 +396,11 @@ Choose the right framework for your use case with this production-focused compar
     with optional local VLM/LLM review to turn forms, flowcharts, tables, and
     screenshot-heavy manuals into semantic Markdown, structured chunks, source
     maps, and split documents for RAG ingestion.
+- [TinyFish Fetch](https://docs.tinyfish.ai/tinyfetch)
+  <!-- verified: 2026-12-21 -->
+  - Managed fetch API that turns web pages into clean Markdown, HTML, or JSON,
+    rendering JavaScript-heavy pages in a browser when needed, so web sources
+    can be ingested without running your own crawler.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured)
   - Open-source pipelines for preprocessing complex, unstructured data.
 
