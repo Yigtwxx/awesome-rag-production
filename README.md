@@ -1060,6 +1060,10 @@ Groundedness, and Answer Relevance.
   - A framework that uses an "LLM-as-a-Judge" to evaluate your pipeline. It
     calculates metrics like Faithfulness (did the answer come from the context?)
     and Answer Relevance without needing human-labeled ground truth.
+- [NeoMundi RAG runtime detection case](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/kabbalah-app-rag)
+  <!-- verified: 2026-12-21 -->
+  - Field report on using runtime measurements to detect a degraded RAG generation
+    round before human review traced it to prompt and template defects.
 - [TruLens](https://github.com/truera/trulens)
   - The library that introduced the RAG Triad (context relevance, groundedness,
     answer relevance) as a systematic evaluation framework. It wraps LangChain,
