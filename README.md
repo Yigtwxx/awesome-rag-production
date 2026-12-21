@@ -398,6 +398,10 @@ Choose the right framework for your use case with this production-focused compar
     maps, and split documents for RAG ingestion.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured)
   - Open-source pipelines for preprocessing complex, unstructured data.
+- [WebReader](https://github.com/induciveai/inducive-webreader)
+  - Hosted API that converts any URL into clean, LLM-ready Markdown for RAG
+    ingestion, with a free trial tier. Built on a Cloudflare Worker; source and
+    OpenAPI spec in the repository.
 
 ## Embedding Models
 
