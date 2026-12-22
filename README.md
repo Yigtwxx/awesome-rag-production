@@ -1323,6 +1323,7 @@ and often layers caching on top — without requiring per-provider changes to ap
 | [Helicone](https://github.com/Helicone/helicone) | Self-host / Cloud | OpenAI + Anthropic | Built-in | Fine-grained token analytics | Cost optimization and prompt versioning |
 | [OpenRouter](https://openrouter.ai/) | Managed | 100+ models | — | Per-request | Unified model marketplace, no infra |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Managed (edge) | Major providers | Built-in | Real-time analytics | Edge-deployed, global routing |
+| [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) | Managed | Multi-provider catalog | — | Per-request | Unified OpenAI-compatible multimodal API, MCP, and SDKs |
 
 - [LiteLLM](https://github.com/BerriAI/litellm)
   - An OpenAI-compatible proxy and SDK wrapper supporting 100+ LLM providers
@@ -1358,6 +1359,11 @@ and often layers caching on top — without requiring per-provider changes to ap
     caching, rate limiting, and real-time analytics with sub-millisecond routing
     overhead; suitable for globally distributed applications where gateway latency
     is a constraint.
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai)
+  <!-- verified: 2026-12-22 -->
+  - A managed OpenAI-compatible AI gateway unifying chat, embeddings, image,
+    video, and audio models behind a single endpoint, with a remote MCP server,
+    npm CLI (`npx veselo-ai`), and official Go, Rust, PHP, and TypeScript SDKs.
 
 **When to Use an LLM Gateway:**
 
