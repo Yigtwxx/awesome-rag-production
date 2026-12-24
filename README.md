@@ -1305,6 +1305,13 @@ different bottleneck — deploying them in combination yields compounding return
   - A production-ready project that allows you to run RAG pipelines completely
     offline. It ensures full data privacy by keeping all ingestion and inference
     local, perfect for highly regulated industries.
+- [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp)
+  <!-- verified: 2026-12-24 -->
+  - MIT-licensed offline PDF redaction and metadata leak auditor (CLI
+    `sophon-pdf-audit`, stdio MCP server, GitHub Action, `pre-commit` hook, and
+    stdlib Python pre-ingestion guard) that flags failed black-box redactions,
+    residual XMP/DocInfo metadata, hidden annotations, and incremental-save
+    history locally before documents enter RAG ingestion pipelines.
 
 ## LLM Gateways & Routing
 
