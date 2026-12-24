@@ -592,6 +592,11 @@ chunk size and overlap, tooling, and how to evaluate chunking on your corpus.
     Supports token, sentence, semantic, recursive, and late-chunking strategies
     in a single API with minimal dependencies. Optimized for throughput —
     suitable for batch indexing pipelines.
+- [DocChunker](https://github.com/vladGriguta/DocChunker)
+  <!-- verified: 2026-12-24 -->
+  - An open-source Python library that chunks Word and PDF files while keeping clause
+    numbers, footnotes, tracked changes, and table column names in the chunks. Runs
+    locally without models or API keys, which suits contracts, procedures, and price lists.
 - [LlamaIndex SemanticSplitterNodeParser](https://docs.llamaindex.ai/en/stable/module_guides/loading/node_parsers/modules/)
   - Splits documents at semantically meaningful boundaries by embedding adjacent
     sentences and measuring cosine distance. Produces more coherent chunks than
