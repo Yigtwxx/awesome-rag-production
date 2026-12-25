@@ -661,6 +661,9 @@ zero-shot retrieval performance.
     superior retrieval quality compared to standard single-vector dense
     retrieval. Upstream has been quiet since mid-2025 — pin your version and
     check compatibility before adopting it in a new pipeline.
+- [WikiVectors](https://wikivectors.com)
+  <!-- verified: 2026-12-25 -->
+  - Hosted hybrid semantic and full-text search, cited-answer, and MCP server over current English Wikipedia updated within the hour, with Python, JS/TS, and Go SDKs.
 
 **GraphRAG:**
 
