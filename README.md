@@ -302,6 +302,7 @@ Choose the right framework for your use case with this production-focused compar
     reasoning, hybrid search, and multimodal support. Designed for scalable
     deployments with automatic citations and enterprise-grade reliability.
 - [advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag)
+  <!-- verified: 2026-12-27 -->
   - A Python library for document question answering that combines BM25 and ChromaDB retrieval with FlashRank reranking, citations, evaluation tools, and Streamlit and FastAPI interfaces.
 - [CocoIndex](https://github.com/cocoindex-io/cocoindex)
   <!-- verified: 2026-12-14 -->
