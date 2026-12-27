@@ -1358,6 +1358,12 @@ and often layers caching on top — without requiring per-provider changes to ap
     caching, rate limiting, and real-time analytics with sub-millisecond routing
     overhead; suitable for globally distributed applications where gateway latency
     is a constraint.
+- [Kaeso](https://github.com/logicplanes/kaeso)
+  <!-- verified: 2026-12-27 -->
+  - An MIT Rust self-hosted AI gateway with hard or soft budgets, SSO,
+    roles, audit logs, and request logs that record cost and timing.
+    Apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change
+    the base URL and key.
 
 **When to Use an LLM Gateway:**
 
