@@ -396,6 +396,12 @@ Choose the right framework for your use case with this production-focused compar
     with optional local VLM/LLM review to turn forms, flowcharts, tables, and
     screenshot-heavy manuals into semantic Markdown, structured chunks, source
     maps, and split documents for RAG ingestion.
+- [TranscriptFeed](https://transcriptfeed.com)
+  <!-- verified: 2026-12-27 -->
+  - Managed YouTube ingestion API and read-only MCP server (`io.github.transcriptfeed/transcriptfeed-mcp`)
+    returning noise-stripped transcripts, video metadata, comments, playlists,
+    and chapter-aware RAG chunks in JSON, Markdown, SRT, or plain text, with
+    Atom RSS feeds, OpenAPI 3.1, and SDKs for Go, Python, JS, and n8n.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured)
   - Open-source pipelines for preprocessing complex, unstructured data.
 
