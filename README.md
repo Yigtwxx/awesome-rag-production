@@ -297,9 +297,8 @@ Choose the right framework for your use case with this production-focused compar
 
 ### Frameworks
 
-- [advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag)
+- [advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag) - A Python library for document question answering that combines BM25 and ChromaDB retrieval with FlashRank reranking, citations, evaluation tools, and Streamlit and FastAPI interfaces.
   <!-- verified: 2026-12-27 -->
-  - A Python library for document question answering that combines BM25 and ChromaDB retrieval with FlashRank reranking, citations, evaluation tools, and Streamlit and FastAPI interfaces.
 - [Agentset](https://github.com/agentset-ai/agentset)
   - Open-source production-ready RAG infrastructure with built-in agentic
     reasoning, hybrid search, and multimodal support. Designed for scalable
