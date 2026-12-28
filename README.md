@@ -385,6 +385,13 @@ Choose the right framework for your use case with this production-focused compar
     data across 100+ languages. Its PP-StructureV3 pipeline recovers tables,
     formulas, and reading order, providing a self-hostable parsing layer for
     document-heavy RAG ingestion.
+- [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4)
+  <!-- verified: 2026-12-28 -->
+  - Apache-2.0 cross-platform ONNX Runtime (CPU/CUDA/DirectML/MIGraphX),
+    OpenVINO, PaddlePaddle, and Rust inference port of the 25-class
+    PP-DocLayoutV4 document layout model (four-point boxes and reading order),
+    producing JSON and visual outputs for RAG PDF ingestion with FP32 box-level
+    parity against official Paddle Inference \[V\].
 - [Reducto](https://reducto.ai/)
   <!-- verified: 2026-07-30 -->
   - Managed document intelligence platform for parsing, extracting, and
