@@ -1034,6 +1034,9 @@ document collections.
 Reliable RAG requires measuring the **RAG Triad**: Context Relevance,
 Groundedness, and Answer Relevance.
 
+- [AI Evals: From Zero to Expert (NosisTech)](https://www.youtube.com/playlist?list=PLEdhRN98r9DU)
+  <!-- verified: 2026-12-28 -->
+  - Public YouTube video course covering production RAG evaluation, error analysis, LLM judges, and trace mining.
 - [Braintrust](https://www.braintrust.dev/)
   - An enterprise-grade platform for evaluating and logging LLM outputs. It
     excels at "Online Evaluation," allowing you to score real-world user
