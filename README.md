@@ -374,9 +374,6 @@ Choose the right framework for your use case with this production-focused compar
     into RAG-ready formats. Upstream has been quiet since late 2025 and the
     project has never cut a tagged release; for a maintained alternative in the
     same slot see OpenDataLoader PDF or PaddleOCR below.
-- [PageFacet](https://github.com/pagefacet/pagefacet-mcp)
-  <!-- verified: 2026-12-29 -->
-  - Public web-to-Markdown, screenshot, and site-verdict API with SHA-256 deduplication, $0 business failures, $0 24h public cache hits, and hard per-request `cost_budget` caps for RAG ingestion.
 - [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf)
   <!-- verified: 2026-08-01 -->
   - Apache-2.0 PDF parser that emits AI-ready structured output while checking
@@ -388,6 +385,9 @@ Choose the right framework for your use case with this production-focused compar
     data across 100+ languages. Its PP-StructureV3 pipeline recovers tables,
     formulas, and reading order, providing a self-hostable parsing layer for
     document-heavy RAG ingestion.
+- [PageFacet](https://github.com/pagefacet/pagefacet-mcp)
+  <!-- verified: 2026-12-29 -->
+  - Public web-to-Markdown, screenshot, and site-verdict API with SHA-256 deduplication, $0 business failures, $0 24h public cache hits, and hard per-request `cost_budget` caps for RAG ingestion.
 - [Reducto](https://reducto.ai/)
   <!-- verified: 2026-07-30 -->
   - Managed document intelligence platform for parsing, extracting, and
