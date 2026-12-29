@@ -368,14 +368,15 @@ Choose the right framework for your use case with this production-focused compar
   - Specialized parsing for complex PDFs with table extraction capabilities.
 - [Marker](https://github.com/datalab-to/marker)
   - High-efficiency PDF, EPUB to Markdown converter using vision models.
-- [PageFacet](https://github.com/pagefacet/pagefacet-mcp)
-  - Public web-to-Markdown, screenshot, and site-verdict API with SHA-256 deduplication, $0 business failures, $0 24h public cache hits, and hard per-request `cost_budget` caps for RAG ingestion.
 - [OmniParse](https://github.com/adithya-s-k/omniparse)
   <!-- verified: 2026-08-21 -->
   - Universal parser for ingesting any data type (documents, multimedia, web)
     into RAG-ready formats. Upstream has been quiet since late 2025 and the
     project has never cut a tagged release; for a maintained alternative in the
     same slot see OpenDataLoader PDF or PaddleOCR below.
+- [PageFacet](https://github.com/pagefacet/pagefacet-mcp)
+  <!-- verified: 2026-12-29 -->
+  - Public web-to-Markdown, screenshot, and site-verdict API with SHA-256 deduplication, $0 business failures, $0 24h public cache hits, and hard per-request `cost_budget` caps for RAG ingestion.
 - [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf)
   <!-- verified: 2026-08-01 -->
   - Apache-2.0 PDF parser that emits AI-ready structured output while checking
