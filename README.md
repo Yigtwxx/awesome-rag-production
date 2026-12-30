@@ -355,6 +355,9 @@ Choose the right framework for your use case with this production-focused compar
     pages into clean, structured markdown or JSON ready for ingestion — with
     async multi-page crawling, JavaScript rendering, and a simple API that
     integrates directly into RAG indexing workflows.
+- [DafTipul PDF to Markdown & RAG Extractor](https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor)
+  <!-- verified: 2026-12-30 -->
+  - Hosted Apify Actor that converts digital PDFs into Markdown, plain text and retrieval chunks that retain page numbers and headings; it does not perform OCR on scanned documents.
 - [Docling](https://github.com/docling-project/docling)
   - IBM's open-source document parser for production AI pipelines. Handles
     advanced PDF understanding (tables, figures, complex layouts) alongside
