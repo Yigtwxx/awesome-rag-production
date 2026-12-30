@@ -1056,7 +1056,7 @@ Groundedness, and Answer Relevance.
     notebook. It also ships adversarial red-teaming and vulnerability scanning,
     covering the security half of RAG evaluation that quality metrics alone miss.
 - [rag-chunk-bench](https://github.com/usmamalik345/rag-chunk-bench)
-  <!-- verified: 2026-12-31 -->
+  <!-- verified: 2026-12-30 -->
   - A zero-dependency Python CLI that compares RAG chunking strategies with BM25 and TF-IDF, measuring
     retrieval metrics, answer spans split across chunks, and latency on your own Markdown corpus before deployment.
 - [Ragas](https://github.com/vibrantlabsai/ragas)
