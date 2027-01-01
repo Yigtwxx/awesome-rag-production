@@ -18,17 +18,17 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "@fontsource-variable/geist": "5.3.0",
-    "@fontsource-variable/geist-mono": "5.3.0",
-    "@fontsource/instrument-serif": "5.3.0",
-    "astro": "7.4.13",
+    "@fontsource-variable/geist": "6.0.1",
+    "@fontsource-variable/geist-mono": "6.0.1",
+    "@fontsource/instrument-serif": "6.0.0",
+    "astro": "7.5.4",
     "gsap": "3.15.1",
-    "lenis": "1.3.29",
+    "lenis": "1.3.32",
     "ogl": "1.0.11"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2",
     "typescript": "6.0.3"
   },
