@@ -5,6 +5,14 @@ adapted from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); as a
 curated list, this repository does not use semantic versions. Planned work is
 tracked in [ROADMAP.md](ROADMAP.md).
 
+## 2027-01
+
+### Security
+
+- The landing site pins the transitive `css-select` dependency to 7.0.0, which
+  brings in `domutils` 4.1.2 and fixes six advisories, two of them high
+  severity. The current `svgo` release still asks for `css-select` 6.
+
 ## 2026-12
 
 ### Added
