@@ -1321,6 +1321,7 @@ and often layers caching on top — without requiring per-provider changes to ap
 | [Bifrost](https://github.com/maximhq/bifrost) | Self-host | 23+ providers | Semantic | Built-in | Self-hosted routing, failover, and governance |
 | [Manifest](https://github.com/mnfst/manifest) | Self-host | API-key, local, and custom providers | — | Per-request, with spend limits | Self-hosted AI governance, routing, and fallbacks |
 | [Helicone](https://github.com/Helicone/helicone) | Self-host / Cloud | OpenAI + Anthropic | Built-in | Fine-grained token analytics | Cost optimization and prompt versioning |
+| [Jarbird](https://jarbird.com) | Managed | Claude + GPT | — | Per-request | OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price). |
 | [OpenRouter](https://openrouter.ai/) | Managed | 100+ models | — | Per-request | Unified model marketplace, no infra |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Managed (edge) | Major providers | Built-in | Real-time analytics | Edge-deployed, global routing |
 
