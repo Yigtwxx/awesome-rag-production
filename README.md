@@ -1229,6 +1229,7 @@ different bottleneck — deploying them in combination yields compounding return
 ### Tools
 
 - [Anthropic Prompt Caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
+- [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) - MIT local-first MCP persona server sharing isolated `AGENTS.md`, `SKILL.md` skills, files, and private notes across coding agents.
   <!-- verified: 2026-08-21 -->
   - Provider-side prefix cache for Claude models that bills cache reads at about
     10% of the standard input price
