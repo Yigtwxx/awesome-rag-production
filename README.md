@@ -1348,6 +1348,10 @@ and often layers caching on top — without requiring per-provider changes to ap
     (change base URL) adds token-level cost tracking, latency dashboards, prompt
     versioning, and caching — without any SDK changes. Particularly strong on cost
     attribution per user, team, or feature.
+- [Infron](https://infron.ai/docs/routing-and-gateway/inference-provider-routing)
+  <!-- verified: 2027-01-01 -->
+  - Infron lets a RAG pipeline set a preferred order for inference providers and
+    control whether generation can fall back to another provider.
 - [OpenRouter](https://openrouter.ai/)
   - A managed model marketplace routing requests to 100+ open and proprietary
     models. Provides unified billing, automatic fallback, and model comparison
