@@ -1358,6 +1358,13 @@ and often layers caching on top — without requiring per-provider changes to ap
     caching, rate limiting, and real-time analytics with sub-millisecond routing
     overhead; suitable for globally distributed applications where gateway latency
     is a constraint.
+- [NexRoute](https://nexroute.run)
+  <!-- verified: 2027-01-02 -->
+  - A managed OpenAI-compatible API gateway: one base URL and key for chat
+    (streaming and tool calls), embeddings, image generation, speech and
+    transcription, so a RAG pipeline can index with an embedding model and answer
+    with a chat model from the same client. Its permanent free tier needs only an
+    e-mail sign-up, which suits prototypes and CI runs before paid models.
 
 **When to Use an LLM Gateway:**
 
